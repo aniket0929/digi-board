@@ -37,3 +37,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 
 1. fixed the use search params shud be wrapped in React.use error
+
+2. Made the app UI more mobile responsive
+
+3. Currently working on creating a homepage 
